@@ -1,0 +1,4 @@
+# Nunca subir datos ni archivos de Excel a este repo público
+*.xlsx
+*.xls
+*.csv
